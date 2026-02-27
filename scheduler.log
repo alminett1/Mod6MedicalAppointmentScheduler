@@ -1,0 +1,6 @@
+﻿[2026-02-23 16:07:05] WARN: Validation error: Invalid date/time format. Use yyyy-MM-dd HH:mm (e.g., 2025-11-15 09:30).
+[2026-02-23 16:07:13] WARN: Cancel failed: Appointment 'A2002' not found.
+[2026-02-23 16:07:32] WARN: Validation Error:Invalid date/time format. Use yyyy-MM-dd HH:mm (e.g., 2025-11-15 09:30).
+[2026-02-23 16:07:55] WARN: Validation Error:Invalid date/time format. Use yyyy-MM-dd HH:mm (e.g., 2025-11-15 09:30).
+[2026-02-26 21:02:23] WARN: Invalid time: Appointment must be within business hours: 08:00-17:00.
+[2026-02-26 21:04:01] INFO: Added [T4004] 2026-02-13 14:15-14:45 | Angelique Keenan with Dr Burk (Room301B
